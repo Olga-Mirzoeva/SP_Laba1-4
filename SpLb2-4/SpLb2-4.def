@@ -1,0 +1,6 @@
+LIBRARY
+EXPORTS
+g_nDllCallsCount @ 1
+g_nFnCallsCount @ 2
+nSpLb24 @ 3
+fnSpLb24 @ 4

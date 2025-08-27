@@ -1,0 +1,2 @@
+﻿#define SPLB24_API __declspec(dllexport)
+#define SPLB24_API __declspec(dllimport)
